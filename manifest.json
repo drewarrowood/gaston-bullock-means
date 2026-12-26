@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "gaston-bullock-means",
+  "slug": "gaston-bullock-means",
+  "short_slug": "means",
+  "bot_name": "Gaston Bullock Means",
+  "thoth_card": "X Fortune",
+  "slot": "10",
+  "librarian_rank": 52,
+  "repo": "drewarrowood/gaston-bullock-means",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 901903,
+    "sha256": "b7a3e7bbd7430d9e063137a5cc0a8c729260b254467665eec1596bd9e7b33401",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "8490a69fd1c563803ebd3e14e2b0c6b2d2a5ea24e0f9cecc3be5891112ec0fe5",
+    "WRITINGS.md": "c21d507248de520094245143643ff95f145f18eaf3071ff7b2e2c1cca6b1c531",
+    "library/INDEX.json": "250164de2fb19fd247cd2ddd07236c18958baedba288886956aa6afa3904850e",
+    "portrait/SOURCE.txt": "2028c9be6aae62fde5d785a6d55a07298ea70fdd9a5475770de434fd87726d9d",
+    "portrait/avatar.gif": "b7a3e7bbd7430d9e063137a5cc0a8c729260b254467665eec1596bd9e7b33401",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "2b7190d15ede2402fbf2453f25a6e63344630b75f439febb08b928bf76b93302"
+  }
+}

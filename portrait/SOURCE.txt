@@ -1,0 +1,7 @@
+Persona: Gaston Bullock Means
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 901903
+SHA-256: b7a3e7bbd7430d9e063137a5cc0a8c729260b254467665eec1596bd9e7b33401
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
