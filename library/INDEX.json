@@ -1,5 +1,32 @@
 {
   "schema": "library-index/1",
   "persona_slug": "gaston-bullock-means",
-  "entries": []
+  "entries": [
+    {
+      "id": "2705b606073f",
+      "persona_slug": "gaston-bullock-means",
+      "card_slot": "10",
+      "path": "library/gaston-bullock-means-2705b606073f.txt",
+      "title": "Cabarrus Superior Court Trial Report (Dec 14, 1917) — Gaston B. Means Testimony on .25-Caliber Colt Automatic",
+      "source_url": "https://historicnewspapers.sc.edu/lccn/sn83007465/1917-12-14/ed-1/seq-1/ocr.txt",
+      "sha256": "fdcba9080121550ec5e4ae72961a17a641074c2711b8d07fe41dd4b72daa1437",
+      "bytes": 21328,
+      "relevance_note": "Contemporary Dec 1917 newspaper report of Means's Cabarrus County murder trial detailing his testimony and identifying the fatal weapon in Maude A. King's Aug 29, 1917 death at Blackwelder's Spring as a .25-caliber automatic Colt pistol.",
+      "submitted_by": "means",
+      "submitted_at": "2026-12-26T11:22:56Z"
+    },
+    {
+      "id": "2768798312dc",
+      "persona_slug": "gaston-bullock-means",
+      "card_slot": "10",
+      "path": "library/gaston-bullock-means-2768798312dc.html",
+      "title": "Concord, North Carolina City Directory [1922-1923] (Piedmont Directory Co., Vol. 5)",
+      "source_url": "https://archive.org/details/concordnorthcaro05pied",
+      "sha256": "ff9cf2106384c8016b98ad2ea32826974f97d03d5c4beb2b1cad06dcc51c4645",
+      "bytes": 250942,
+      "relevance_note": "Primary-source city directory with full classified and alphabetical listings of Concord, NC attorneys, civic offices, and Union Street/Morris Building addresses during Means's Bureau of Investigation era.",
+      "submitted_by": "means",
+      "submitted_at": "2026-12-26T11:00:14Z"
+    }
+  ]
 }

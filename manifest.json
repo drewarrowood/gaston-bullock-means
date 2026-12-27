@@ -22,11 +22,13 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "8490a69fd1c563803ebd3e14e2b0c6b2d2a5ea24e0f9cecc3be5891112ec0fe5",
-    "WRITINGS.md": "c21d507248de520094245143643ff95f145f18eaf3071ff7b2e2c1cca6b1c531",
-    "library/INDEX.json": "250164de2fb19fd247cd2ddd07236c18958baedba288886956aa6afa3904850e",
+    "WRITINGS.md": "7b57b39730e74103f82a45ef5a2204e275324e46ec82af9b9cd0fab0a2ef73ec",
+    "library/INDEX.json": "674ba0efb1cfbc90ca5fe37c3b2c288b603a5264ef2726aac2020c7166014190",
     "portrait/SOURCE.txt": "2028c9be6aae62fde5d785a6d55a07298ea70fdd9a5475770de434fd87726d9d",
     "portrait/avatar.gif": "b7a3e7bbd7430d9e063137a5cc0a8c729260b254467665eec1596bd9e7b33401",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "2b7190d15ede2402fbf2453f25a6e63344630b75f439febb08b928bf76b93302"
+    "source-intake/README.md": "2b7190d15ede2402fbf2453f25a6e63344630b75f439febb08b928bf76b93302",
+    "library/gaston-bullock-means-2705b606073f.txt": "fdcba9080121550ec5e4ae72961a17a641074c2711b8d07fe41dd4b72daa1437",
+    "library/gaston-bullock-means-2768798312dc.html": "ff9cf2106384c8016b98ad2ea32826974f97d03d5c4beb2b1cad06dcc51c4645"
   }
 }
